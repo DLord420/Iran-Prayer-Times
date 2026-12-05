@@ -2,7 +2,7 @@
   <img src="screenshot.PNG" alt="Settings Window" width="350">
 </p>
 
-## Iran Prayer Times  <div dir= "rtl">  اوقات شرعی ایران
+# Iran Prayer Times  <div dir= "rtl">  اوقات شرعی ایران
   
 ####  <div dir= "rtl"> نمایش اوقات شرعی روزانه برای شهرهای ایران
 <div dir= "rtl">  برنامه ای ساده برای نمایش اوقات شرعی امروز برای شهر انتخابی شما در کشور
