@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshot.png" alt="Settings Window" width="350">
+  <img src="screenshot.PNG" alt="Settings Window" width="350">
 </p>
 
 ## Iran Prayer Times  <div dir= "rtl">  اوقات شرعی ایران
