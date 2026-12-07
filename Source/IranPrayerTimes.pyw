@@ -376,7 +376,7 @@ class LargeCityComboBox(QComboBox):
 
 
 class MainWindow(QMainWindow):
-    """Main window for the Azan Prayer Times app with RTL Persian UI."""
+    """Main window for the Iran Prayer Times app with RTL Persian UI."""
 
     def __init__(self):
         """Initialize the main window with widgets and layouts."""
