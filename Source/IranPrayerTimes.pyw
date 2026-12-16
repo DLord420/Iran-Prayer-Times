@@ -34,8 +34,8 @@ import sys
 from pathlib import Path
 
 import jdatetime
-from PySide6.QtCore import Qt
-from PySide6.QtGui import QFont, QIcon
+from PySide6.QtCore import Qt, QUrl
+from PySide6.QtGui import QDesktopServices, QFont, QIcon
 from PySide6.QtWidgets import (
     QApplication,
     QComboBox,
@@ -375,13 +375,28 @@ class LargeCityComboBox(QComboBox):
         return p
 
 
+class LinkLabel(QLabel):
+    """A QLabel subclass that opens a URL when clicked."""
+
+    def __init__(self, text: str, url: str, parent=None):
+        """Initialize with display text and target URL."""
+        super().__init__(text, parent)
+        self.url = url
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
+
+    def mousePressEvent(self, event):
+        """Override to open the URL when the label is clicked."""
+        QDesktopServices.openUrl(QUrl(self.url))
+        super().mousePressEvent(event)
+
+
 class MainWindow(QMainWindow):
     """Main window for the Iran Prayer Times app with RTL Persian UI."""
 
     def __init__(self):
         """Initialize the main window with widgets and layouts."""
         super().__init__()
-        self.setWindowTitle("اوقات شرعی")
+        self.setWindowTitle("اوقات شرعی ایران")
         self.resize(280, 280)
 
         central_widget = QWidget()
@@ -517,6 +532,15 @@ class MainWindow(QMainWindow):
         close_button.setFont(QFont("Segoe UI", 11))
         close_button.clicked.connect(self.close)
         main_layout.addWidget(close_button, alignment=Qt.AlignHCenter)
+
+        # GitHub link label (bottom left)
+        self.github_label = LinkLabel(
+            "Iran Prayer Times",
+            "https://github.com/DLord420/Iran-Prayer-Times",
+        )
+        self.github_label.setFont(QFont("Segoe UI", 11))
+        self.github_label.setStyleSheet("color: blue; text-decoration: underline;")
+        main_layout.addWidget(self.github_label, alignment=Qt.AlignLeft)
         main_layout.addStretch()
 
         # Initialize display
