@@ -535,11 +535,11 @@ class MainWindow(QMainWindow):
 
         # GitHub link label (bottom left)
         self.github_label = LinkLabel(
-            "Iran Prayer Times",
+            "اوقات شرعی ایران",
             "https://github.com/DLord420/Iran-Prayer-Times",
         )
         self.github_label.setFont(QFont("Segoe UI", 11))
-        self.github_label.setStyleSheet("color: blue; text-decoration: underline;")
+        self.github_label.setStyleSheet("color: black; text-decoration: underline;")
         main_layout.addWidget(self.github_label, alignment=Qt.AlignLeft)
         main_layout.addStretch()
 
