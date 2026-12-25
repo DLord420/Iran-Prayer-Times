@@ -26,6 +26,7 @@ Usage:
     Run directly:
 
         python IranPrayerTimes.pyw
+DLord
 """
 
 import json
@@ -48,6 +49,9 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
+
+SCRIPT_VERSION = "۱.۰.۱"
+WINDOW_TITLE = f"اوقات شرعی ایران   {SCRIPT_VERSION}"
 
 # Set Persian locale once at module load time
 jdatetime.set_locale(jdatetime.FA_LOCALE)
@@ -396,7 +400,7 @@ class MainWindow(QMainWindow):
     def __init__(self):
         """Initialize the main window with widgets and layouts."""
         super().__init__()
-        self.setWindowTitle("۱.۰.۱   اوقات شرعی ایران")
+        self.setWindowTitle(WINDOW_TITLE)
         self.resize(280, 280)
 
         central_widget = QWidget()
