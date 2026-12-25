@@ -396,7 +396,7 @@ class MainWindow(QMainWindow):
     def __init__(self):
         """Initialize the main window with widgets and layouts."""
         super().__init__()
-        self.setWindowTitle("اوقات شرعی ایران")
+        self.setWindowTitle("۱.۰.۱   اوقات شرعی ایران")
         self.resize(280, 280)
 
         central_widget = QWidget()
